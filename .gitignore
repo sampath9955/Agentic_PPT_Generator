@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+generated/*
+!generated/.gitkeep
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
