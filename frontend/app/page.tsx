@@ -88,7 +88,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-1 text-sm text-slate-400">
-              Create presentations with AI assistance
+              Create editable presentations with automated layouts
             </p>
           </div>
 
@@ -106,7 +106,7 @@ export default function Home() {
         <div className="flex flex-col justify-center">
 
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-blue-400">
-            Your AI presentation workspace
+            Your presentation workspace
           </p>
 
           <h2 className="text-4xl font-bold leading-tight sm:text-5xl">
@@ -124,7 +124,7 @@ export default function Home() {
           <div className="mt-8 grid grid-cols-2 gap-4">
 
             {[
-              ["01", "AI content planning"],
+              ["01", "Rule-based layout selection"],
               ["02", "Smart slide creation"],
               ["03", "Professional themes"],
               ["04", "PowerPoint export"],
@@ -237,7 +237,7 @@ export default function Home() {
                   <option>Business</option>
                   <option>Research</option>
                   <option>Technology</option>
-                  <option>Creative</option>
+                  <option>Startup pitch</option>
                 </select>
 
               </div>
